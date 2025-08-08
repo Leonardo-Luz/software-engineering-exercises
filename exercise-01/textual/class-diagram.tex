@@ -1,0 +1,87 @@
+\chapter*{Diagrama de Classes}
+
+\begin{tikzpicture}
+  \begin{class}[text width=4cm]{Plano}{-1,0}
+    \attribute{- id: UUID}
+    \attribute{- tipo: Frequencia}
+    \attribute{- validade: Date}
+    \attribute{- valor: float}
+    \attribute{- horarios: Interval[] }
+
+    \operation{+ manter (): void}
+  \end{class}
+
+  \begin{class}[text width=4cm]{<<enumeration>> Frequencia}{4,0}
+    \attribute{MENSAL}
+    \attribute{SEMESTRAL}
+    \attribute{ANUAL}
+  \end{class}
+
+  \begin{class}[text width=4cm]{<<enumeration>> FormaPagamento}{9,0}
+    \attribute{DINHEIRO}
+    \attribute{CREDITO}
+    \attribute{DEBITO}
+  \end{class}
+
+  \begin{class}[text width=13cm]{Matricula}{4.5,-5}
+    \attribute{- idPlano UUID}
+    \attribute{- cpfAluno: String}
+    \attribute{- idInstrutor: UUID}
+    \attribute{- dataInicio: Date}
+    \attribute{- dataVencimento: Date}
+    \attribute{- valor: float}
+    \attribute{- formaPagamento: FormaPagamento}
+
+    \operation{+ cancelarMatricula (): void}
+    \operation{+ mudarFormaPagamento (formaPagamento: FormaPagamento): void}
+    \operation{+ renovarMatricula (): void}
+    \operation{+ manter (): void}
+  \end{class}
+
+  \begin{class}[text width=7cm]{Treino}{10,-17}
+    \attribute{- cpfAluno: String}
+    \attribute{- idInstrutor: UUID}
+    \attribute{- dataMontado: Date}
+    \attribute{- dataInicio: Date}
+    \attribute{- dataFim: Date}
+    \attribute{- exercicioInfo: String}
+    \attribute{- series: int}
+    \attribute{- repeticoes: int}
+
+    \operation{+ manter (): void}
+  \end{class}
+
+  \begin{class}[text width=10cm]{Aluno}{0,-12.5}
+    \attribute{- cpf: String}
+    \attribute{- nome: String}
+    \attribute{- telefone: String}
+    \attribute{- endereco: String}
+    \attribute{- peso: float}
+    \attribute{- altura: float}
+    \attribute{- observacoes: String[]}
+
+    \operation{+ adicionarObservacao (observacao: String): void}
+    \operation{+ manter (): void}
+  \end{class}
+
+  \begin{class}[text width=7cm]{Instrutor}{10,-12.5}
+    \attribute{- id: UUID}
+    \attribute{- cpf: String}
+    \attribute{- nome: String}
+    \attribute{- telefone: String}
+    \attribute{- endereco: String}
+
+    \operation{+ manter (): void}
+  \end{class}
+
+  % Composition
+  \draw[diamond-, shorten >=1pt] (Plano) -- (Matricula);
+  \draw[diamond-, shorten >=1pt] (Aluno) -- (Matricula);
+
+  % Aggregation
+  \draw[open diamond-, shorten >=1pt] (Matricula) -- (Instrutor);
+
+  \draw[open diamond-, shorten >=1pt] (Treino) -- (Aluno);
+  \draw[open diamond-, shorten >=1pt] (Treino) -- (Instrutor);
+
+\end{tikzpicture}

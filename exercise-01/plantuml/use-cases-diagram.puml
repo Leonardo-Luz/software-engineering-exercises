@@ -1,0 +1,37 @@
+@startuml
+  actor Aluno
+  actor Instrutor
+  actor Administrador
+
+  rectangle "Sistema da MegaPlus" {
+    usecase "Visualizar Treino" as VisualizarTreinos
+
+    usecase "Treino A" as TreinoA
+    usecase "Treino B" as TreinoB
+    usecase "Treino C" as TreinoC
+
+    usecase "Manter Treino" as ManterTreino
+    usecase "Manter Plano" as ManterPlano
+
+    usecase "Cadastrar Aluno" as CadastrarAluno
+    usecase "Manter Matrícula" as ManterMatricula
+    usecase "Manter Aluno" as ManterAluno
+    usecase "Manter Instrutor" as ManterInstrutor
+    usecase "Processar Pagamento" as ProcessarPagamento
+  }
+
+  Aluno --> VisualizarTreinos
+  Instrutor --> ManterTreino
+  Administrador --> ManterPlano
+  Administrador --> ManterMatricula
+  Administrador --> ManterInstrutor
+  Administrador --> CadastrarAluno
+
+  VisualizarTreinos ..> TreinoA : <<extend>>
+  VisualizarTreinos ..> TreinoB : <<extend>>
+  VisualizarTreinos ..> TreinoC : <<extend>>
+
+  CadastrarAluno ..> ManterMatricula : <<include>>
+  CadastrarAluno ..> ManterAluno : <<include>>
+  CadastrarAluno ..> ProcessarPagamento : <<include>>
+@enduml
