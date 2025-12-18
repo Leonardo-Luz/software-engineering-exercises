@@ -1,0 +1,189 @@
+\documentclass[12pt,openany]{report}
+\usepackage{float}
+\usepackage{longtable}
+\usepackage[table]{xcolor}
+
+\definecolor{headergray}{gray}{0.85}
+
+\begin{document}
+
+\section*{Objetivo}
+
+Considerando o conteúdo e pesquisas que você pode fazer na internet construa um quadro comparativo das metodologias vistas em aula, abordando os seguintes itens:
+
+\begin{itemize}
+    \item \textbf{Modelo}
+    \item \textbf{Prós}
+    \item \textbf{Contras}
+    \item \textbf{Requisitos} (Flexibilidade de alteração dos requisitos)
+    \item \textbf{Sistemas} (Tipos e tamanhos de projetos de sistemas que melhor se aplica)
+    \item \textbf{Entrega} (versão entrega para o cliente: quantas e quando)
+    \item \textbf{Documentação} (tipo e volume de documentação do sistema)
+\end{itemize}
+
+\begin{table}[H]
+    \centering
+    \begin{longtable}{|l|}
+        \hline
+        \rowcolor{headergray}
+        \textbf{Modelo Cascata} &
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Requisitos:} Pouca flexibilidade. Requisitos devem ser bem definidos e estáveis desde o início.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Sistemas:} Projetos com requisitos bem definidos e pouca necessidade de mudança. Sistemas menores a médios.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Entrega:} Uma única entrega ao final do projeto.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Documentação:} Documentação completa e detalhada em cada fase do projeto (requisitos, design, implementação, teste).} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Prós}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Fácil entendimento (inclusive pelo cliente)} \\
+        \multicolumn{1}{|p{14cm}|}{- Propõe uma estimativa de custo inicialmente} \\
+        \multicolumn{1}{|p{14cm}|}{- Impõe disciplina, gera documentações claras e rígidas em cada fase} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Contras}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Raramente um projeto é sequencial e com requisitos estáveis} \\
+        \multicolumn{1}{|p{14cm}|}{- Feedback tardio aumenta custos para rever algo} \\
+        \multicolumn{1}{|p{14cm}|}{- Mudanças são caras} \\
+        \multicolumn{1}{|p{14cm}|}{- Dificuldade de lidar com mudanças} \\
+        \multicolumn{1}{|p{14cm}|}{- Versão do software disponível somente no final} \\
+        \hline
+    \end{longtable}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \begin{longtable}{|l|}
+        \hline
+        \rowcolor{headergray}
+        \textbf{Modelo Incremental} &
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Requisitos:} Flexibilidade moderada. Permite incorporar mudanças em incrementos, mas a arquitetura geral deve ser clara.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Sistemas:} Projetos de tamanho médio a grande, onde funcionalidades podem ser entregues em partes. Sistemas evolutivos.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Entrega:} Múltiplas entregas de incrementos funcionais ao longo do projeto.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Documentação:} Documentação incremental, com foco em cada incremento e na integração com os anteriores.} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Prós}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Custo reduzido para acolher mudanças} \\
+        \multicolumn{1}{|p{14cm}|}{- Mais fácil obter feedback} \\
+        \multicolumn{1}{|p{14cm}|}{- Não exige equipes grandes: os módulos são menores} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Contras}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Sistemas críticos (que exigem uma melhor definição dos requisitos inicialmente)} \\
+        \multicolumn{1}{|p{14cm}|}{- Dificuldade: implementar um incremento pode ter depêndencia de partes do sistema (outros incrementos)} \\
+        \multicolumn{1}{|p{14cm}|}{- Arquitetura instável (pode variar demais)} \\
+        \multicolumn{1}{|p{14cm}|}{- Dificuldade de manter documentação atualizada devido aos ajustes nos requisitos} \\
+        \hline
+    \end{longtable}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \begin{longtable}{|l|}
+        \hline
+        \rowcolor{headergray}
+        \textbf{Modelo Prototipagem} &
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Requisitos:} Alta flexibilidade. Ideal para requisitos incertos ou em evolução. O protótipo ajuda a definir os requisitos.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Sistemas:} Projetos onde os requisitos não são claros ou onde a interface do usuário é crítica. Sistemas inovadores.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Entrega:} Entrega de protótipos para avaliação e feedback. A entrega final depende da evolução do protótipo.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Documentação:} Documentação inicial focada nos objetivos do protótipo. A documentação completa é gerada após a estabilização dos requisitos.} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Prós}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Auxilia ao cliente enxergar melhor a solução} \\
+        \multicolumn{1}{|p{14cm}|}{- Auxilia na elicitação de requisitos – quando nem o cliente tem certeza do que quer} \\
+        \multicolumn{1}{|p{14cm}|}{- Não exige um conhecimento aprofundado dos requisitos} \\
+        \multicolumn{1}{|p{14cm}|}{- Ajuda a descobrir e entender os requisitos} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Contras}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Os individuos confundirem o protótipo com o software } \\
+        \multicolumn{1}{|p{14cm}|}{- Pressa em tornar o software operacional a partir do protótipo pode gerar código de má qualidade e com dificuldade de manutenção } \\
+        \hline
+    \end{longtable}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \begin{longtable}{|l|}
+        \hline
+        \rowcolor{headergray}
+        \textbf{Modelo em V} &
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Requisitos:} Requisitos bem definidos e estáveis são essenciais. Mudanças são difíceis e custosas.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Sistemas:} Projetos com alta necessidade de confiabilidade e qualidade, como sistemas embarcados ou críticos. Sistemas de médio porte.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Entrega:} Uma única entrega do sistema completo após as fases de verificação e validação.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Documentação:} Documentação detalhada em cada fase, com planos de teste e relatórios de verificação e validação. Forte ênfase em rastreabilidade.} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Prós}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Correspondência clara entre desenvolvimento e testes} \\
+        \multicolumn{1}{|p{14cm}|}{- Facilita detecção precoce de erros – melhora da qualidade do produto} \\
+        \multicolumn{1}{|p{14cm}|}{- Documentação detalhada: apesar do esforço extra, facilita comunicação e manutenção futura} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Contras}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Ciclo de desenvolvimento longo (precisa verificar e validar)} \\
+        \multicolumn{1}{|p{14cm}|}{- Custo alto por causa do tempo elevado:} \\
+        \multicolumn{1}{|p{14cm}|}{- Modelo rígido e inflexível a mudanças} \\
+        \multicolumn{1}{|p{14cm}|}{- Não ideal para projetos pequenos} \\
+        \hline
+    \end{longtable}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \begin{longtable}{|l|}
+        \hline
+        \rowcolor{headergray}
+        \textbf{Modelo Espiral} &
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Requisitos:} Alta flexibilidade. Permite mudanças e refinamentos ao longo do projeto. O foco está na gestão de riscos.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Sistemas:} Projetos grandes e complexos, com alto risco e requisitos em evolução. Sistemas de alto investimento.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Entrega:} Entregas incrementais de protótipos e versões refinadas do sistema. O número e o momento das entregas dependem da avaliação de riscos e do feedback do cliente.} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{\textbf{Documentação:} Documentação evolutiva, com foco na arquitetura, gestão de riscos e decisões tomadas em cada iteração.} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Prós}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Gestão de risco eficiente: flexível e adaptável} \\
+        \multicolumn{1}{|p{14cm}|}{- Melhora contínua: refinamento} \\
+        \multicolumn{1}{|p{14cm}|}{- Escalabilidade: bom para projetos grandes} \\
+        \multicolumn{1}{|p{14cm}|}{- Participação ativa do cliente} \\
+        \hline
+        \rowcolor{headergray}
+        \multicolumn{1}{|l|}{\textbf{Contras}} \\
+        \hline
+        \multicolumn{1}{|p{14cm}|}{- Custo e tempo: Caro} \\
+        \multicolumn{1}{|p{14cm}|}{- Gerenciamento difícil: exige bom entendimento e equipe experiente para avaliar os riscos} \\
+        \multicolumn{1}{|p{14cm}|}{- Requisitos iniciais não tão claros: já que lida com requisitos em evolução} \\
+        \hline
+    \end{longtable}
+\end{table}
+
+\end{document}
